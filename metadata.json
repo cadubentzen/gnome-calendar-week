@@ -1,0 +1,12 @@
+{
+  "name": "Calendar Week Number",
+  "description": "Displays the ISO week number in the top bar date/time",
+  "uuid": "calendar-week@cadubentzen",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48"
+  ],
+  "version": 1
+}
