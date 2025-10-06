@@ -1,0 +1,28 @@
+# French translations for Calendar Week Number package.
+# Copyright (C) 2025 Carlos Bentzen <cadubentzen@igalia.com>
+# This file is distributed under the same license as the Calendar Week Number package.
+# Automatically generated, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Calendar Week Number 1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-06 22:12+0200\n"
+"PO-Revision-Date: 2025-10-06 22:12+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: extension.js:35
+#, javascript-format
+msgid "W%d"
+msgstr "S%d"
+
+#: extension.js:38
+#, javascript-format
+msgid "%s W%d"
+msgstr "%s S%d"
